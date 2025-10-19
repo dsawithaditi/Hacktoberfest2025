@@ -1,0 +1,132 @@
+:root {
+    --primary-color: #00ffea;       /* Neon cyan */
+    --secondary-color: #ff00ff;     /* Neon magenta */
+    --background-dark: #0d0d0d;     /* Dark background */
+    --card-background: #111;        /* Card dark gray */
+    --text-light: #eee;             /* Light text */
+    --shadow-color: rgba(0, 255, 234, 0.2); 
+    --glow-color: rgba(0, 255, 234, 0.5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d0d0d, #1a1a1a, #0d0d0d);
+    overflow: hidden;
+}
+
+.profile-card {
+    position: relative;
+    width: 340px;
+    background: var(--card-background);
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 0 20px var(--shadow-color);
+    border: 1px solid rgba(0, 255, 234, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px var(--glow-color), 0 0 60px var(--secondary-color);
+}
+
+.profile-image-container {
+    display: inline-block;
+    padding: 5px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+.profile-image-container img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #111;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-image-container:hover img {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 20px var(--primary-color), 0 0 30px var(--secondary-color);
+}
+
+.name {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 10px 0 5px 0;
+    text-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--secondary-color);
+}
+
+.title {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 0.95em;
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.profile-socials {
+    margin: 25px 0;
+}
+
+.profile-socials a {
+    color: var(--text-light);
+    font-size: 1.5em;
+    margin: 0 10px;
+    transition: color 0.3s ease, transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.profile-socials a:hover {
+    color: var(--primary-color);
+    transform: translateY(-5px) scale(1.2);
+    text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--secondary-color);
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 35px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: #111;
+    font-weight: 600;
+    font-size: 1em;
+    text-decoration: none;
+    box-shadow: 0 0 15px var(--primary-color), 0 0 30px var(--secondary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 0 25px var(--primary-color), 0 0 50px var(--secondary-color);
+}
+
+/* Neon shine effect placeholder */
+.shine {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    pointer-events: none;
+    overflow: hidden;
+}
