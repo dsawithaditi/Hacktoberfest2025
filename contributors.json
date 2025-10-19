@@ -61,5 +61,14 @@
     "github_profile_url": "https://github.com/seobysoumik",
     "project_netlify_link": "https://soumik-profile-card.netlify.app/",
     "tags": ["animated", "light-theme"]
+  },
+  {
+    "name": "Sara",
+    "occupation": "Student",
+    "place": "Europe",
+    "bio": "Pationate about learning new things and exploring the world of computer science.",
+    "github_profile_url": "https://github.com/codeUser073",
+    "project_netlify_link": "https://profile-card-073.netlify.app/",
+    "tags": ["minimalist", "animation", "dark-theme", "light-theme","pixel"]
   }
 ]

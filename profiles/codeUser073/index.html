@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intro Card – Your Name</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<main class="site">
+    <!-- Background gradient & subtle noise -->
+    <div aria-hidden="true" class="bg"></div>
+    <div aria-hidden="true" class="noise"></div>
+
+    <!-- CARD -->
+    <article class="card" role="region" aria-label="Introduction card">
+        <!-- Accent ring -->
+        <div class="ring"></div>
+
+        <!-- Header / identity -->
+        <header class="id">
+            <div class="avatar-wrap">
+                <img class="avatar" src="assets/images/profile.png"  />
+            </div>
+            <div class="intro">
+                <h1 class="name"> codeUser073 </h1>
+                <p class="title">Computer Science student</p>
+                <p class="meta">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    Earth, Milky-Way
+                    <span class="dot">•</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- Actions -->
+        <nav class="actions" aria-label="Primary actions">
+            <a class="btn primary" href="mailto:wardi.zahra91@gmail.com">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                Contact Me
+            </a>
+            <a class="btn primary" href="https://github.com/codeUser073">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                Github
+            </a>
+
+        </nav>
+
+        <!-- Toggle theme   -->
+        <button class="btn icon" id="theme-toggle" aria-label="Toggle dark mode">
+            <i class="fa-regular fa-moon"></i>
+        </button>
+    </article>
+</main>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
