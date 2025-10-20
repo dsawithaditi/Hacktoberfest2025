@@ -61,5 +61,14 @@
     "github_profile_url": "https://github.com/seobysoumik",
     "project_netlify_link": "https://soumik-profile-card.netlify.app/",
     "tags": ["animated", "light-theme"]
+  },
+  {
+    "name": "Sahil Kumar",
+    "occupation": "Full Stack Developer",
+    "place": "India",
+    "bio": "Full Stack Developer passionate about building scalable web apps with modern tech stacks. I love crafting seamless user experiences and exploring cloud deployment & AI integrations.",
+    "github_profile_url": "https://github.com/Sahilariouss03",
+    "project_netlify_link": "https://sahilariouss-card.netlify.app/",
+    "tags": ["minimalist", "animation", "light-theme"]
   }
 ]
