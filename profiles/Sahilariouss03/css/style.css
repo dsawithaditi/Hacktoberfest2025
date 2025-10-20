@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a192f; /* Deep navy tone */
+}
+
+.card {
+  background: #ffffff;
+  color: #0a192f;
+  border-radius: 20px;
+  width: 340px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #0a192f;
+  margin-bottom: 15px;
+}
+
+.card-title {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.card-btn {
+  background: #0a192f;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.card-btn:hover {
+  background: #102c4c;
+  transform: scale(1.05);
+}
+
+.card-btn a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
