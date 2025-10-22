@@ -61,5 +61,14 @@
     "github_profile_url": "https://github.com/seobysoumik",
     "project_netlify_link": "https://soumik-profile-card.netlify.app/",
     "tags": ["animated", "light-theme"]
+  },
+  {
+    "name": "Mahendra Kumar Sahu",
+    "occupation": "Full-Stack Developer",
+    "place": "Ranchi, Jharkhand, India",
+    "bio": "Passionate about building scalable MERN apps.",
+    "github_profile_url": "https://github.com/mahi-in9",
+    "project_netlify_link": "https://lustrous-youtiao-3dce91.netlify.app/",
+    "tags": ["minimalist", "glassmorphism", "dark-theme"]
   }
 ]

@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+.card {
+  position: relative;
+  width: 320px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px 25px;
+  text-align: center;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+}
+
+.card-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg, #00ffff, #ff00ff, #00ffff, #ff00ff);
+  animation: rotate 6s linear infinite;
+  filter: blur(70px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.profile-pic img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00ffff;
+  margin-bottom: 15px;
+  z-index: 1;
+  position: relative;
+}
+
+.name {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  z-index: 1;
+  position: relative;
+}
+
+.role {
+  font-size: 1rem;
+  color: #a9f7ff;
+  margin-bottom: 15px;
+  z-index: 1;
+  position: relative;
+}
+
+.bio {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  opacity: 0.85;
+  margin-bottom: 20px;
+  z-index: 1;
+  position: relative;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  z-index: 1;
+  position: relative;
+}
+
+.social-links img {
+  width: 28px;
+  filter: brightness(0.9);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.social-links img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  border: none;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+  position: relative;
+}
+
+.card:hover .card-glow {
+  opacity: 0.5;
+}
