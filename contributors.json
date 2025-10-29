@@ -61,5 +61,14 @@
     "github_profile_url": "https://github.com/seobysoumik",
     "project_netlify_link": "https://soumik-profile-card.netlify.app/",
     "tags": ["animated", "light-theme"]
+  },
+  {
+    "name": "Ekta sachdev",
+    "occupation": "B.Tech CSE (AI & ML)",
+    "place": "Pune, India",
+    "bio": "Passionate about web development, AI, and solving challenging problems.",
+    "github_profile_url": "https://github.com/esachdev28",
+    "project_netlify_link": "https://sparkling-tulumba-429c03.netlify.app/",
+    "tags": ["minimalist", "glassmorphism", "dark-theme", "responsive"]
   }
 ]
