@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOKE Honoré - Fullstack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="profile-card">
+        <div class="decoration decoration-1"></div>
+        <div class="decoration decoration-2"></div>
+        
+        <div class="profile-header">
+            <div class="profile-pic">SH</div>
+            <h1 class="profile-name">SOKE Honoré</h1>
+            <p class="profile-title">Fullstack Web Developer</p>
+            <p class="profile-description">Domain driven web developer for fintech and fashion mode. SMEs deserve specialized builder.</p>
+        </div>
+        
+        <div class="skills-section">
+            <h3 class="section-title">Skills</h3>
+            <div class="skills-container">
+                <span class="skill">Django</span>
+                <span class="skill">Python</span>
+                <span class="skill">PostgreSQL</span>
+                <span class="skill">API Design</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">System design</span>
+                <span class="skill">Docker</span>
+                <span class="skill">Git</span>
+            </div>
+        </div>
+        
+        <div class="contact-section">
+            <h3 class="section-title">Contact</h3>
+            <div class="contact-buttons">
+                <a href="https://github.com/RhooneN" class="contact-btn">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:honoredesoke@gmail.com" class="contact-btn">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add a subtle animation to skills on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const skills = document.querySelectorAll('.skill');
+            skills.forEach((skill, index) => {
+                setTimeout(() => {
+                    skill.style.opacity = '0';
+                    skill.style.transform = 'translateY(20px)';
+                    skill.style.transition = 'all 0.5s ease';
+                    
+                    setTimeout(() => {
+                        skill.style.opacity = '1';
+                        skill.style.transform = 'translateY(0)';
+                    }, 100);
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
