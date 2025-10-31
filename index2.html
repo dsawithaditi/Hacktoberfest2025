@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacktoberfest 2025 - Developer Profile Showcase</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon (optional) -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="background-aurora"></div>
+
+    <div class="container">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <h1 class="logo">Profile Showcase</h1>
+            <div class="nav-links">
+                <a href="https://github.com/dsawithaditi/Hacktoberfest2025" target="_blank" rel="noopener" class="nav-link">
+                    <i class="ri-github-fill"></i> GitHub Repo
+                </a>
+                <a href="https://github.com/dsawithaditi/Hacktoberfest2025#how-to-contribute" target="_blank" rel="noopener" class="nav-cta">
+                    Contribute <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h2>The Contributor Gallery</h2>
+                <p class="subtitle">
+                    A showcase of creative developer profile cards from the open-source community. Built for Hacktoberfest 2025.
+                </p>
+                <a href="https://github.com/dsawithaditi/Hacktoberfest2025#how-to-contribute" target="_blank" rel="noopener" class="hero-cta">
+                    Start Contributing Today
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Search -->
+            <div class="search-container">
+                <i class="ri-search-line" aria-hidden="true"></i>
+                <label for="search-input" class="sr-only">Search Contributors</label>
+                <input type="text" id="search-input" placeholder="Search by name, bio, or tags (e.g., minimalist)">
+            </div>
+
+            <!-- Contributors -->
+            <section id="contributors-container" aria-live="polite"></section>
+            <div id="sentinel" aria-hidden="true"></div>
+            <div id="loader" aria-hidden="true"></div>
+            <p id="no-results" class="no-results-message" hidden>No contributors found matching your search.</p>
+        </main>
+    </div>
+
+    <!-- Contributor Modal -->
+    <div id="modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button id="modal-close" class="modal-close-button" aria-label="Close">&times;</button>
+            <div id="modal-iframe-container"></div>
+            <div id="modal-info"></div>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div id="preview-modal" class="modal-overlay" aria-hidden="true">
+        <div class="preview-modal-content" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+            <div class="preview-modal-header">
+                <h3 id="preview-modal-title">Device Preview</h3>
+                <div id="device-controls" class="device-controls" role="toolbar" aria-label="Device view controls">
+                    <button data-device="mobile" title="Mobile View" aria-label="Mobile View">
+                        <i class="ri-smartphone-line"></i>
+                    </button>
+                    <button data-device="tablet" title="Tablet View" aria-label="Tablet View">
+                        <i class="ri-tablet-line"></i>
+                    </button>
+                    <button data-device="desktop" class="active" title="Desktop View" aria-label="Desktop View">
+                        <i class="ri-computer-line"></i>
+                    </button>
+                </div>
+                <button id="preview-modal-close" class="modal-close-button" aria-label="Close Preview">&times;</button>
+            </div>
+            <div id="preview-iframe-container" class="preview-iframe-container view-desktop">
+                <iframe id="preview-iframe" title="Live Project Preview"></iframe>
+            </div>
+            <div class="preview-modal-footer">
+                <a href="#" id="preview-cta" target="_blank" rel="noopener" class="hero-cta">
+                    Go to Live Project <i class="ri-external-link-line"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
